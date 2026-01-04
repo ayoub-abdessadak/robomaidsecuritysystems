@@ -1,0 +1,16 @@
+{
+  "waardevolle_objecten": [
+    "juwelen",
+    "Pokemon kaarten",
+    "goudstaven",
+    "televisie"
+  ],
+  "nacht_start": "22:00",
+  "nacht_einde": "06:00",
+  "modus_normaal": "normaal",
+  "modus_stil": "stil",
+  "max_waardevolle_per_run": 2,
+  "min_zekerheid_waardevol": 0.9,
+  "boris_naam": "Boris",
+  "boris_min_events": 3
+}
